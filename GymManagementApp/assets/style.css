@@ -1,0 +1,83 @@
+/* Global Dark Theme */
+body {
+    background-color: #121212;
+    color: #f7f3f3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #fafafa;
+}
+
+/* Tables */
+.table,
+.table thead,
+.table tbody,
+.table tr,
+.table th,
+.table td {
+    background-color: transparent !important;
+    background: transparent !important;
+}
+
+.table {
+    color: inherit;
+}
+
+.table thead th,
+.table th {
+    background-color: transparent !important;
+    color: inherit !important;
+}
+
+.table td {
+    color: inherit !important;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #2ecc71;
+    border: none;
+}
+
+.btn-warning {
+    background-color: #f39c12;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    border: none;
+}
+
+/* Status badges */
+.badge.bg-success {
+    background-color: #27ae60 !important;
+}
+
+.badge.bg-danger {
+    background-color: #c0392b !important;
+}
+
+/* Containers */
+.container {
+    margin-top: 30px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+/* Fix text visibility in light tables */
+.table-light td,
+.table-light th {
+    color: #000000 !important;
+}
+/* Make table column headers white with black text.  Remove !important on background so individual pages can
+   supply their own header colour (e.g. cyan on members list). */
+.table thead th {
+    /* keep text light; allow pages to override header background */
+    /* background-color: #ffffff00 !important; */
+    color: #f7f7f7 !important;
+}
